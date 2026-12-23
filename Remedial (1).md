@@ -8,10 +8,19 @@ NIM: 1251170085
 2. Loop Through the Keys (Perulangan meluai kunci-kunci)  
    Bagian ini adalah perulangan untuk mengambil semua key dari sebuah map.   
    
-
 | Contoh | Hasil |
 | :---- | :---- |
-| void main() {  var capitals \= {  'Norway': 'Oslo',  'Sweden': 'Stockholm',  'Denmark': 'Copenhagen',  };  for (var country in capitals.keys)  { String city \= capitals\[country\]\!;  print('\$city is in \$country');  }  }  | Norway Sweden  Denmark |
+| void main() {  
+      var capitals \= {  
+         'Norway': 'Oslo',  
+         'Sweden': 'Stockholm',  
+         'Denmark': 'Copenhagen',  
+      };  
+      for (var country in capitals.keys)  { 
+         String city \= capitals\[country\]\!;  
+         print('\$city is in \$country');  
+         }  
+   }  | Norway Sweden  Denmark |
 
    Dapat juga pakai kunci (key) untuk mencari nilainya (value) di dalam perulangan (loop). Tanda \! memberi tahu Dart bahwa nilai tersebut tidak null (kosong), dan hal ini aman dilakukan di sini karena kunci tersebut berasal dari map itu sendiri.
 
