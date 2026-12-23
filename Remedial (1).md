@@ -2,7 +2,7 @@ Nama: Shanaya Maudy Ayunda
 Kelas: 3C  
 NIM: 1251170085
 
-**##A. Dart Loop Maps**  
+## A. Dart Loop Maps
 1. Pengertian  
    Terdapat loop atau perulangan dalam Dart melalui sebuah map yang mengunakan perulangan for-in. Map memiliki 3 bagian yang bisa dipakai pada perulangan, yaitu pertama, keys yang dipakai untuk mengambil semua kunci yang ada di dalam map. Kedua, values yang berguna untuk mnegmabil semua nilai yang ada di dalam map. Ketiga, entries yang dipakai untuk mengambil pasangan antara key dan value sekaligus. Perulangan pada Map akan selalu mengikuti urutan data saat pertama kali ditambahkan.  
 2. Loop Through the Keys (Perulangan meluai kunci-kunci)  
