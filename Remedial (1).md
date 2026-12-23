@@ -2,15 +2,13 @@ Nama: Shanaya Maudy Ayunda
 Kelas: 3C  
 NIM: 1251170085
 
-1. **Dart Loop Maps**  
+##**A**. **Dart Loop Maps**  
 1. Pengertian  
    Terdapat loop atau perulangan dalam Dart melalui sebuah map yang mengunakan perulangan for-in. Map memiliki 3 bagian yang bisa dipakai pada perulangan, yaitu pertama, keys yang dipakai untuk mengambil semua kunci yang ada di dalam map. Kedua, values yang berguna untuk mnegmabil semua nilai yang ada di dalam map. Ketiga, entries yang dipakai untuk mengambil pasangan antara key dan value sekaligus. Perulangan pada Map akan selalu mengikuti urutan data saat pertama kali ditambahkan.  
 2. Loop Through the Keys (Perulangan meluai kunci-kunci)  
    Bagian ini adalah perulangan untuk mengambil semua key dari sebuah map.   
-   
-| Contoh | Hasil |
-| :---- | :---- |
-| void main() {  
+Contohnya: 
+ void main() {  
       var capitals \= {  
          'Norway': 'Oslo',  
          'Sweden': 'Stockholm',  
@@ -20,7 +18,9 @@ NIM: 1251170085
          String city \= capitals\[country\]\!;  
          print('\$city is in \$country');  
          }  
-   }  | Norway Sweden  Denmark |
+   }
+Hasil: 
+   Norway Sweden  Denmark
 
    Dapat juga pakai kunci (key) untuk mencari nilainya (value) di dalam perulangan (loop). Tanda \! memberi tahu Dart bahwa nilai tersebut tidak null (kosong), dan hal ini aman dilakukan di sini karena kunci tersebut berasal dari map itu sendiri.
 
