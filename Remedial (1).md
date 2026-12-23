@@ -7,8 +7,10 @@ NIM: 1251170085
    Terdapat loop atau perulangan dalam Dart melalui sebuah map yang mengunakan perulangan for-in. Map memiliki 3 bagian yang bisa dipakai pada perulangan, yaitu pertama, keys yang dipakai untuk mengambil semua kunci yang ada di dalam map. Kedua, values yang berguna untuk mnegmabil semua nilai yang ada di dalam map. Ketiga, entries yang dipakai untuk mengambil pasangan antara key dan value sekaligus. Perulangan pada Map akan selalu mengikuti urutan data saat pertama kali ditambahkan.  
 2. Loop Through the Keys (Perulangan meluai kunci-kunci)  
    Bagian ini adalah perulangan untuk mengambil semua key dari sebuah map.   
-Contohnya: 
- void main() {  
+Contohnya:
+<img width="1045" height="543" alt="Screenshot 2026-12-20 084610" src="https://github.com/user-attachments/assets/6076afc4-b34c-4627-a5fc-c187cf982f75" />
+
+void main() {  
       var capitals \= {  
          'Norway': 'Oslo',  
          'Sweden': 'Stockholm',  
