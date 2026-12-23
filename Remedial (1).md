@@ -8,11 +8,9 @@ NIM: 1251170085
 2. Loop Through the Keys (Perulangan meluai kunci-kunci)  
    Bagian ini adalah perulangan untuk mengambil semua key dari sebuah map.   
 Contohnya:
-<img width="1045" height="543" alt="Screenshot 2026-12-20 084610" src="https://github.com/user-attachments/assets/6076afc4-b34c-4627-a5fc-c187cf982f75" />
-
 void main() {  
-      var capitals \= {  
-         'Norway': 'Oslo',  
+   var capitals \= {  
+      'Norway': 'Oslo',  
          'Sweden': 'Stockholm',  
          'Denmark': 'Copenhagen',  
       };  
