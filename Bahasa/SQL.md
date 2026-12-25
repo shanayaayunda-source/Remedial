@@ -191,14 +191,14 @@ Contoh ini memakai WHERE untuk nyaring data perusahaan yang berada di Indonesia.
    Sintaks SQL
 ``` sql
    SELECT   
-   ‘Penerbit’ AS Jenis,  
+   'Penerbit' AS Jenis,  
    NamaPenerbit AS NamaPerusahaan,  
    Kota,  
    Negara,  
    FROM Penerbit  
    UNION  
    SELECT   
-   ‘Distributor’,   
+   'Distributor',   
    Kota,   
    Negara  
    FROM Distributor;
