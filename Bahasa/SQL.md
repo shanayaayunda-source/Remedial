@@ -20,7 +20,7 @@ Dan pilihan dari tabel "Suppliers"
 | 2 | New Orleans Cajun Delights  | Shelley Burke  | P.O. Box 78934  | New Orlean  | 70117  | USA  |
 | 3 | Grandma Kelly’s Homestead | Regina Murphy | 707 Oxford Rd. | Ann Arbor | 48104 | USA |
 
-## - SQL Union Operator
+## A SQL Union Operator
 1. Pengertian SQL UNION  
    UNION adalah perintah pada SQL yang digunakan untuk menggabungkan hasil dari dua atau lebih perintah SELECT menjadi satu hasil data. Structured Query Language atau disingkat SQL merupakan bahasa yang dipakai untuk mengelola dan mengambil data dari database. Union itu membuat baris data yang sama secara otomatis akan dihilangkan sehingga baris yang ditampilkan hnaya muncul sekali.  
 2. Syarat UNION  
@@ -70,7 +70,7 @@ Hasilnya akan berurutan karena ada perintah ORDER by Country. Jika beberapa cust
 
    Perintah tersebut digunakan untuk menggabungkan daftar nama, kota, dan negara dari dua tabel berbeda, yaitu tabel Customers dan Suppliers yang menjadi satu daftar panjang ke bawah. Karena keduanya disatukan, ditambahkan kolom label buatan bernama Type supaya kamu tetap bisa membedakan mana yang berasal dari pelanggan dengan tulisan Customer' dan mana yang dari pemasok dengan tulisan 'Supplier'. Penggunaan kata kunci UNION juga secara otomatis membuang baris yang datanya kembar persis, sehingga hasil akhirnya bersih dan tidak ada duplikat.
 
-**B. SQL UNION ALL Operator**
+## B. SQL UNION ALL Operator
 
 1. Pengertian SQL UNION All  
    Merupakan perintah SQL yang dipakai untuk menggabungkan hasil dari dua atau lebih perintah SELECT dengan tetap mempertahankan semua baris, termasuk data yang duplikat.  
@@ -115,7 +115,7 @@ Tabel Distributor
 | 4 | Literasi Mandiri | Maya Sari | Jl. MalioboroNo. 6 | Yogyakarta | 55213 | Indonesia |
 | 5 | Karya Distribusi | Rizal Pratama | Rama IV Road No. 20 | Bangkok | 10500 | Thailand |
 
-1. UNION menggabungkan Daftar Negara  
+**1. UNION menggabungkan Daftar Negara** 
    Sintaks SQL
 
    SELECT Negara FROM Penerbit  
@@ -134,7 +134,7 @@ Tabel Distributor
 Penjelasan:  
 Perintah ini digunakan untuk menggabungkan data negara dari tabel Penerbit dan Distributor. Karena menggunakan UNION, data negara yang sama hanya ditampilkan satu kali. Contohnya, Indonesia yang terdapat pada kedua tabel tidak akan ditampilkan berulang kali. 
 
-2. UNION dengan ORDER BY  
+**2. UNION dengan ORDER BY**
    Sintaks SQL
 
    SELECT Kota FROM Penerbit  
@@ -156,7 +156,7 @@ Perintah ini digunakan untuk menggabungkan data negara dari tabel Penerbit dan D
 Penjelasan:  
 Perintah ini dipakai buat menggabungkan daftar kota dari tabel Penerbit dan Distributor. Penggunaan UNION membuat kota yang sama hanya muncul satu kali. Sementara itu, ORDER BY Kota digunakan untuk mengurutkan hasil berdasarkan nama kota secara alfabetis.  
 
-3. UNION dengan WHERE  
+**3. UNION dengan WHERE**
    Sintaks SQL
 
    SELECT NamaPenerbit AS NamaPerusahaan, Kota, Negara  
@@ -181,7 +181,7 @@ Perintah ini dipakai buat menggabungkan daftar kota dari tabel Penerbit dan Dist
 Penjelasan:  
 Contoh ini memakai WHERE untuk nyaring data perusahaan yang berada di Indonesia. Setelah data disaring dari kedua tabel, hasilnya digabungkan menggunakan UNION. Jadi, hanya perusahaan yang berasal dari Indonesia yang ditampilkan. 
 
-4. UNION dengan AS (Alias)  
+**4. UNION dengan AS (Alias)**  
    Sintaks SQL
 
    SELECT   
@@ -216,7 +216,7 @@ Contoh ini memakai WHERE untuk nyaring data perusahaan yang berada di Indonesia.
 Penjelasan:  
 Contoh ini menggunakan AS untuk memberikan nama sementara pada kolom. Kolom Jenis dipakai untuk menunjukkan asal data, yaitu Penerbit atau Distributor. Sementara itu, NamaPerusahaan digunakan sebagai nama kolom sementara yang menampung nama perusahaan dari kedua tabel jadi data dari kedua tabel dapat digabungkan sekaligus dibedakan berdasarkan jenis perusahaannya.
 
-5. UNION ALL untuk Menggabungkan Daftar Negara  
+**5. UNION ALL untuk Menggabungkan Daftar Negara**
    Sintaks SQL
 
    SELECT Negara FROM Penerbit  
