@@ -2,6 +2,8 @@ Nama: Shanaya Maudy Ayunda
 Kelas: 3C  
 NIM: 1251170085
 
+# SQL UNION dan SQL UNION ALL
+
 ## SQL UNION dan UNION ALL
 ### Contoh Basis Data  
 Contoh beberapa dari tabel "Customers": 
